@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import SingleCreativeMind from './SingleCreativeMind'
+import Slider from 'react-infinite-logo-slider'
 
 function CreativeMind() {
   const ref = useRef(null)
@@ -46,18 +47,21 @@ function CreativeMind() {
                 </h2>
               </motion.div>
             </div>
-            <div className='flex overflow-hidden mt-10 [mask-image:linear-gradient(to_right,transparent,black_20%,black_80%,transparent)]'>
-            
-              <div className='grid md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-8'>
-                {creativeMindList?.map((item: any, index: any) => {
-                  return (
+            <div className='w-full overflow-hidden mt-10 [mask-image:linear-gradient(to_right,transparent,black_20%,black_80%,transparent)]'>
+              {creativeMindList && creativeMindList.length > 0 && (
+                <Slider
+                  width="300px"
+                  duration={10}
+                  pauseOnHover={true}
+                  blurBorders={false}
+                >
+                  {creativeMindList?.map((item: any, index: any) => (
                     <motion.div {...bottomAnimation(index)} key={index}>
                       <SingleCreativeMind key={index} creativemind={item}/>
                     </motion.div>
-                  )
-                })}
-              </div> 
-            
+                  ))}
+                </Slider>
+              )}
             </div>
            
            </div>

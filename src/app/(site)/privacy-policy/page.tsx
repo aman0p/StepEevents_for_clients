@@ -16,37 +16,62 @@ export default function Page() {
                             Privacy Policy
                         </h1>
                         <div className="bg-white dark:bg-dark_black p-8 rounded-2xl">
-                            <p className="text-opacity-60">
-                                This Privacy Statement explains how Personal Information about our (potential) customers and other individuals using our services is collected, used and disclosed by Getnextjstemplates and its respective affiliates ("us", "we", "our" or "Getnextjstemplates"). This Privacy Statement describes our privacy practices in relation to the use of our websites (including any customer portal or interactive customer website) (
-                                <Link href="https://getnextjstemplates.com/" className="text-dark_black">https://getnextjstemplates.com/</Link>), our software (Getnextjstemplates), services, solutions, tools, and related applications, services, and programs, including research and marketing activities, offered by us (the "Services"), as well as your choices regarding use, access, storage and correction of Personal Information. It also describes how we collect, use, disclose and otherwise process Personal Information collected in relation to our Services and otherwise in the course of our business activities.</p>
+                            
 
-                            <p className="text-opacity-60">By signing up to our Services and by agreeing to our General Terms and Conditions required to use certain of our Services, you agree to the collection, usage, storage and disclosure of information described in this Privacy Statement.</p>
-
-                            <p className="text-opacity-60">Our Services may contain links to other websites or services; and information practices and/or the content of such other websites or services shall be governed by the privacy statements of such other websites or services.</p>
-
-                            <p className="text-opacity-60">We may change this Privacy Statement from time to time. If we make changes, we will notify you by revising the date at the top of the statement and providing you with additional notifications of such (such as adding a statement to our homepage, in our Getnextjstemplates Preview app or sending you a notification). We encourage you to review the Privacy Statement whenever you use our Services to stay informed about our information practices and the ways you can help protect your privacy.</p>
+                            <p className="text-opacity-60">At Step Events, we value your privacy and are committed to protecting your personal data. This policy outlines how we collect, use, and store your information.
+                            </p>
 
                             <div className="my-6">
-                                <h4 className="font-semibold">Personal information collection </h4>
+                                <h4 className="font-semibold">Information We Collect: </h4>
                                 <p className="mt-6">
-                                    While using our Services, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. For example, we collect information when you create an account, request customer support or otherwise communicate with us. The types of information we may collect include basic user information (such as your name, email address, social media avatar, telephone number and photograph), company information and any other information you choose to provide.
+                                - Personal details (name, email, phone number, etc.) provided during registration or contact forms
                                 </p>
+                                <p className="font-semibold">- Volunteer information (availability, skills, etc.) for event coordination
+                                </p>
+                                <p className="font-semibold">- Client information (event details, requirements, etc.) for event planning
+                                </p>
+                            
+                            </div>
+                            <div className="my-6">
+                                <h4 className="font-semibold">How We Use Your Information:  </h4>
+                                <p className="mt-6 text-opacity-60">- To manage events, coordinate logistics, and communicate with you</p>
+                                <p className="font-semibold">- To send newsletters, updates, and promotional materials (you can opt-out anytime)</p>
+                                <p className="font-semibold">- To improve our services and tailor experiences to your needs</p>
 
+                                
+                            </div>
+                            <div className="my-6">
+                                <h4 className="font-semibold">Data Sharing: </h4>
+                                <p className="mt-6 text-opacity-60">- We share data with event partners, vendors, and authorities only as necessary for event execution. </p>
+                                <p>- We ensure our partners and vendors adhere to similar data protection standards</p>
+                            </div>
+                            <div className="my-6">
+                                <h4 className="font-semibold">Data Security:  </h4>
+                                <p className="mt-6 text-opacity-60">- We implement robust security measures to protect your data.</p>
+                                <p>- We regularly update our systems to prevent unauthorized access</p>
+                               
+                            </div>
+                            <div className="my-6">
+                                <h4 className="font-semibold">Your Rights: </h4>
                                 <p className="mt-6 text-opacity-60">
-                                    We will not collect financial information from you (such as your payment card number, expiration date or security code). All payments to us are handled via a third party, Getnextjstemplates
-                                    <Link href="https://getnextjstemplates.com/" className="text-dark_black">(https://getnextjstemplates.com/)</Link>. We refer to their Privacy Statement <Link href="https://getnextjstemplates.com/" className="text-dark_black">(https://getnextjstemplates.com/)</Link>.
+                                - You can access, modify, or delete your personal data by contacting us
                                 </p>
+                                <p>- You can opt-out of marketing communications anytime</p>
 
                             </div>
                             <div className="my-6">
-                                <h4 className="font-semibold">Personal information you provide to us</h4>
+                                <h4 className="font-semibold">Changes to This Policy: </h4>
                                 <p className="mt-6 text-opacity-60">
-                                    While using our Services, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. For example, we collect information when you create an account, request customer support or otherwise communicate with us. The types of information we may collect include basic user information (such as your name, email address, social media avatar, telephone number and photograph), company information and any other information you choose to provide.
-                                </p>
+                                    - We may update this policy to reflect changes in our practices or laws.</p>
+                                <p>- We'll notify you of significant changes</p>
+                                
+                            </div>
+                            <div className="my-6">
+                                <h4 className="font-semibold">Contact Us: </h4>
                                 <p className="mt-6 text-opacity-60">
-                                    We will not collect financial information from you (such as your payment card number, expiration date or security code). All payments to us are handled via a getnextjstemplates{" "}
-                                    <Link href="https://www.paddle.com/" className="text-dark_black">(https://getnextjstemplates.com)</Link>. We refer to their Privacy Statement <Link href="https://www.paddle.com/" className="text-dark_black">https://getnextjstemplates.com/</Link>.
-                                </p>
+                                If you have questions or concerns about our privacy policy, please contact us at [insert contact email or phone number].</p>
+                                <p>By using our website and services, you agree to this privacy policy</p>
+                                
                             </div>
                         </div>
                     </div>

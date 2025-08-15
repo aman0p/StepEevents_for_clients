@@ -8,7 +8,7 @@ const resend = new Resend(process.env.RESEND_API_KEY);
 export interface EmailResponse {
   success: boolean;
   message: string;
-  data?: any;
+  data?: unknown;
 }
 
 export class ResendMailerService {
@@ -47,14 +47,14 @@ export class ResendMailerService {
         message: 'Notification email sent successfully',
         data,
       };
-    } catch (error: any) {
-      console.error('Email sending error:', error, error?.stack);
+    } catch (error: unknown) {
+      console.error('Email sending error:', error, error instanceof Error ? error.stack : null);
       return {
         success: false,
         message: 'Failed to send notification email',
         data: {
-          error: error?.message || error,
-          stack: error?.stack || null,
+          error: error instanceof Error ? error.message : String(error),
+          stack: error instanceof Error ? error.stack : null,
         },
       };
     }
@@ -90,14 +90,14 @@ export class ResendMailerService {
         message: 'Confirmation email sent successfully',
         data,
       };
-    } catch (error: any) {
-      console.error('Email sending error:', error, error?.stack);
+    } catch (error: unknown) {
+      console.error('Email sending error:', error, error instanceof Error ? error.stack : null);
       return {
         success: false,
         message: 'Failed to send confirmation email',
         data: {
-          error: error?.message || error,
-          stack: error?.stack || null,
+          error: error instanceof Error ? error.message : String(error),
+          stack: error instanceof Error ? error.stack : null,
         },
       };
     }
@@ -147,7 +147,7 @@ export class ResendMailerService {
           data: {
             error,
             // 'error' may not have a 'stack' property if it's an ErrorResponse, so only include if present
-            stack: typeof error === 'object' && 'stack' in error ? (error as any).stack : null,
+            stack: typeof error === 'object' && 'stack' in error ? (error as Error).stack : null,
           },
         };
       }
@@ -157,11 +157,15 @@ export class ResendMailerService {
         message: 'Test email sent successfully',
         data,
       };
-    } catch (error) {
+    } catch (error: unknown) {
+      console.error('Test email error:', error, error instanceof Error ? error.stack : null);
       return {
         success: false,
         message: 'Test email failed',
-        data: error,
+        data: {
+          error: error instanceof Error ? error.message : String(error),
+          stack: error instanceof Error ? error.stack : null,
+        },
       };
     }
   }

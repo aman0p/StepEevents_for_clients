@@ -36,7 +36,7 @@ export const contactFormSchema = z.object({
         'Lucknow',
         'Jaipur',
         'Surat',
-        'Ahemdabad',
+        'Ahmedabad',
         'Mumbai',
         'Goa',
         'Other'
@@ -58,7 +58,7 @@ export const contactFormSchema = z.object({
   
   message: z
     .string()
-    .min(5, 'Message must be at least 10 characters long')
+    .min(5, 'Message must be at least 5 characters long')
     .max(1000, 'Message must be less than 1000 characters')
     .trim()
 })

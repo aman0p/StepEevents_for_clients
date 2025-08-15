@@ -87,7 +87,7 @@ function WebResult() {
                   <sup>%</sup>
                 </h2>
                 <p className='mt-2 text-dark_black/60 dark:text-white/60'>
-                  Sucess Rate
+                  Success Rate
                 </p>
               </div>
             </div>

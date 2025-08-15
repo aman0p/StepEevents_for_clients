@@ -208,7 +208,7 @@ function ContactForm() {
                       <option value='Lucknow'>Lucknow</option>
                       <option value='Jaipur'>Jaipur</option>
                       <option value='Surat'>Surat</option>
-                      <option value='Ahemdabad'>Ahemdabad</option>
+                      <option value='Ahmedabad'>Ahmedabad</option>
                       <option value='Mumbai'>Mumbai</option>
                       <option value='Goa'>Goa</option>
                       <option value='Other'>Other</option>

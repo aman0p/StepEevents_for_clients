@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
+import Slider from 'react-infinite-logo-slider'
 
 
 const SingleCreativeMind = ({
@@ -11,14 +12,15 @@ const SingleCreativeMind = ({
 
     return (
         
+<Slider.Slide>
              <div
-            className='group flex flex-col gap-6 items-center justify-center max-w-80'>
+            className='group flex flex-col gap-6 items-center justify-center w-[300px] px-2'>
             <div className='group-hover:grayscale'>
                 <Image
                     src={image}
                     alt={name}
-                    width={625}
-                    height={410}
+                    width={280}
+                    height={280}
                     className='rounded-2xl'
                     unoptimized={true}
                 />
@@ -73,8 +75,7 @@ const SingleCreativeMind = ({
                 </div>
             </div>
         </div>
-    
-       
+        </Slider.Slide>
     )
 }
 
