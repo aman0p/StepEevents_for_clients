@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 export const metadata: Metadata = {
-    title: "Terms & Condition | Step Events",
+    title: "Step Events | Terms & Conditions",
 };
 
 export default function Page() {

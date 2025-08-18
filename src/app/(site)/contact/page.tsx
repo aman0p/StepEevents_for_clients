@@ -3,7 +3,7 @@ import ContactForm from "@/app/components/contact-form";
 import Faq from "@/app/components/home/faq";
 import { Metadata } from "next";
 export const metadata: Metadata = {
-    title: "Contact | Step Events",
+    title: "Step Events | Contact",
 };
 
 export default function Page() {

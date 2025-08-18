@@ -52,7 +52,7 @@ const footerData = {
     contactDetails: {
         name:"Contact Details",
         address: "81 Rivington Street London EC2A 3AY",
-        email: "hello@StepEvents",
+        email: "hello@step-events.com",
         phone: "0105 192 3556"
     },
     copyright: "©2025 Step Events. All Rights Reserved"

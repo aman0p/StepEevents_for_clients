@@ -1,4 +1,3 @@
-import { Metadata } from "next";
 import Brand from "./components/home/brand";
 import CreativeMind from "./components/home/creative-mind";
 import Testimonials from "./components/home/customer-stories";
@@ -8,11 +7,6 @@ import Innovation from "./components/home/innovation";
 import OnlinePresence from "./components/home/online-presence";
 import Solutions from "./components/home/solution";
 import WebResult from "./components/home/web-result";
-
-export const metadata: Metadata = {
-    title: "Step Events | Manpower Agency",
-};
-
 
 export default function Home() {
   return (

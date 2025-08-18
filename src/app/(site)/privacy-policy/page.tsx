@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 export const metadata: Metadata = {
-    title: "Privacy Policy | Step Events",
+    title: "Step Events | Privacy Policy",
 };
 
 export default function Page() {
