@@ -34,14 +34,14 @@ const Header = () => {
                 ? ' rounded-full shadow-sm bg-white dark:bg-dark_black'
                 : null
               } `}>
-            <div className='flex items-center gap-2 ml-2'>
-              {/* <Image
+          <div className='flex items-center gap-2'>
+              <Image
                 src='/images/logo/logo2.svg'
                 alt='Step Events Logo'
                 width={100}
                 height={100}
-                className='w-9 h-9 invert dark:invert-0'
-              /> */}
+                className='w-8.5 h-8.5 invert dark:invert-0'
+              />
               <Link href='/' className='cursor-pointer text-2xl uppercase z-2 font-semibold tracking-tight '>Step Events</Link>
             </div>
             <div className='hidden lg:flex bg-dark_black/5 dark:bg-white/5 rounded-3xl py-3 px-2'>

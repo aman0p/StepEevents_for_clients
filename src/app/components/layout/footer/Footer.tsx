@@ -28,13 +28,13 @@ const Footer = () => {
         <div className='flex flex-col xl:flex-row py-16 gap-10 justify-between border-b border-dark_black/10 dark:border-white/10'>
           <div className='flex flex-col gap-6 max-w-md'>
           <div className='flex items-center gap-2'>
-              {/* <Image
+              <Image
                 src='/images/logo/logo2.svg'
                 alt='Step Events Logo'
                 width={100}
                 height={100}
-                className='w-9 h-9 invert dark:invert-0'
-              /> */}
+                className='w-8.5 h-8.5 invert dark:invert-0'
+              />
               <Link href='/' className='cursor-pointer text-2xl uppercase z-2 font-semibold tracking-tight '>Step Events</Link>
             </div>
             <p className='opacity-60'>{footerData?.brand?.tagline}</p>
