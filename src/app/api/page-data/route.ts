@@ -64,31 +64,31 @@ const brandList: brand[] = [
 const innovationList: innovation[] = [
   {
     image: '/images/home/innovation/brand.svg',
-    title: 'Brand\nStrategy',
+    title: 'Ticketing',
     bg_color: 'bg-purple/20',
     txt_color: 'text-purple',
   },
   {
     image: '/images/home/innovation/digitalmarketing.svg',
-    title: 'Digital\nMarketing',
+    title: 'Registration',
     bg_color: 'bg-blue/20',
     txt_color: 'text-blue',
   },
   {
     image: '/images/home/innovation/uiux.svg',
-    title: 'UI/UX\nDesign',
+    title: 'Gate Management',
     bg_color: 'bg-orange/20',
     txt_color: 'text-orange',
   },
   {
     image: '/images/home/innovation/analitics.svg',
-    title: 'Analytics &\nReporting',
+    title: 'Cashless',
     bg_color: 'bg-green/20',
     txt_color: 'text-green',
   },
   {
     image: '/images/home/innovation/webdevp.svg',
-    title: 'Web\nDevelopment',
+    title: 'Food & Beverages',
     bg_color: 'bg-pink/20',
     txt_color: 'text-pink',
   },
@@ -99,54 +99,80 @@ const onlinePresenceList: onlinePresence[] = [
     image: '/images/home/onlinePresence/online_img_1.jpg',
     title: 'FlowBank',
     tag: ['UX Research', 'Interface Design'],
-    link: 'https://www.wrappixel.com/',
+    link: '',
   },
   {
     image: '/images/home/onlinePresence/online_img_2.jpg',
     title: 'Academy.co',
     tag: ['Product Design', 'Interaction Design'],
-    link: 'https://www.wrappixel.com/',
+    link: '',
   },
   {
     image: '/images/home/onlinePresence/online_img_3.jpg',
     title: 'Genome',
     tag: ['Brand identity design', 'UX Research'],
-    link: 'https://www.wrappixel.com/',
+    link: '',
   },
   {
     image: '/images/home/onlinePresence/online_img_4.jpg',
     title: 'Hotto',
     tag: ['Visual Storytelling', 'Web & Mobile Design'],
-    link: 'https://www.wrappixel.com/',
+    link: '',
+  },
+  {
+    image: '/images/home/onlinePresence/online_img_4.jpg',
+    title: 'Hotto',
+    tag: ['Visual Storytelling', 'Web & Mobile Design'],
+    link: '',
+  },
+  {
+    image: '/images/home/onlinePresence/online_img_4.jpg',
+    title: 'Hotto',
+    tag: ['Visual Storytelling', 'Web & Mobile Design'],
+    link: '',
   },
 ]
 
 const creativeMindList: creativeMind[] = [
   {
     image: '/images/home/creative/creative_img_1.png',
-    name: 'Naman B.',
-    position: 'WordPress Developer',
+    name: 'Naman Bhardwaj',
+    position: 'Co-Founder',
     twitterLink: 'https://x.com/',
     linkedinLink: 'https://in.linkedin.com/',
   },
   {
     image: '/images/home/creative/creative_img_2.png',
-    name: 'Bushra',
-    position: 'Social Media Specialist',
+    name: 'Bushra Hena',
+    position: 'Co-Founder',
     twitterLink: 'https://x.com/',
     linkedinLink: 'https://in.linkedin.com/',
   },
   {
     image: '/images/home/creative/creative_img_3.png',
-    name: 'Titiksha',
-    position: 'Product Designer',
+    name: 'Titiksha Jha',
+    position: 'Lead Coordinator',
     twitterLink: 'https://x.com/',
     linkedinLink: 'https://in.linkedin.com/',
   },
   {
     image: '/images/home/creative/creative_img_4.png',
-    name: 'Darko Stanković',
-    position: 'UI Designer',
+    name: 'Aryan Nijhawan',
+    position: 'Lead Coordinator',
+    twitterLink: 'https://x.com/',
+    linkedinLink: 'https://in.linkedin.com/',
+  },
+   {
+    image: '/images/home/creative/creative_img_4.png',
+    name: 'RohanPreet ',
+    position: 'Lead Coordinator',
+    twitterLink: 'https://x.com/',
+    linkedinLink: 'https://in.linkedin.com/',
+  },
+   {
+    image: '/images/home/creative/creative_img_4.png',
+    name: 'Ekagar Dhawan ',
+    position: 'Lead Coordinator',
     twitterLink: 'https://x.com/',
     linkedinLink: 'https://in.linkedin.com/',
   },
@@ -156,13 +182,13 @@ const creativeMindList: creativeMind[] = [
 const WebResultTagList: WebResultTag[] = [
   {
     image: '/images/home/result/creativity.svg',
-    name: 'Creativity',
+    name: 'Reliability',
     bg_color: 'bg-purple/20',
     txt_color: 'text-purple',
   },
   {
     image: '/images/home/result/innovation.svg',
-    name: 'Innovation',
+    name: 'Skills',
     bg_color: 'bg-blue/20',
     txt_color: 'text-blue',
   },
@@ -178,35 +204,48 @@ const WebResultTagList: WebResultTag[] = [
 
 const faqList: faq[] = [
   {
-    faq_que: 'What services does Step Events offer?',
+    faq_que: 'what services does Step Events offer?',
     faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
+      'Step Events offers end-to-end event management solutions including corporate events, college festivals, brand activations, exhibitions, weddings, social gatherings, manpower support, and volunteer management. We specialize in connecting brands, students, and communities to create impactful experiences.',
   },
   {
-    faq_que: 'How long does a typical project take?',
+    faq_que: 'how to book a meeting?',
     faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
+      'Booking a meeting with Step Events is simple. You can:' + '\n' +
+      ' • Reach out through our official email or social media handles.' + '\n' +
+      ' • Fill out the inquiry form on our website (if available).' + '\n' +
+      ' • Or directly DM our coordinators for quick responses. Once we receive your request, our team will schedule a call/meeting at your convenience.',
+  },
+  {
+    faq_que: 'What deliverables does Step Events offer to Client?',
+    faq_ans:
+      'Step Events ensures:' + '\n' +
+      '•	Customized event planning & execution.' + '\n' +
+      '•	Manpower support.' + '\n' +
+      '•	Brand visibility through student & volunteer communities.' + '\n' +
+      '•	Smooth coordination and on-ground execution with clear reporting.',
+  },
+  {
+    faq_que: 'What deliverables does Step Events offer to Volunteers?',
+    faq_ans:
+      'For volunteers, Step Events provides:' + '\n' +
+      '• Hands-on experience in event management & coordination.' + '\n' +
+      '• Remuneration' + '\n' +
+      '• Networking opportunities with brands and professionals.' + '\n' +
+      '• Certificates & recognition for contributions.' + '\n' +
+      '• Exposure to large-scale events, boosting skills and resumes.' + '\n' +
+      '• Fun, engaging, and learning-driven work culture.',
   },
   {
     faq_que: 'How is pricing structured at Step Events?',
     faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
+      `Pricing is tailored depending on the scale, nature, and requirements of the event. We follow a flexible model where:
+	•	Small-scale/campus/community events are priced affordably.
+	•	Corporate and large-scale events have customized packages.
+	•	Collaboration-based events often come with shared costs and benefits.
+We ensure transparent pricing, aligning with client budgets and deliverables.`,
   },
-  {
-    faq_que: 'Do you offer ongoing support after project completion?',
-    faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
-  },
-  {
-    faq_que: 'How often will I receive updates on my project?',
-    faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
-  },
-  {
-    faq_que: 'How often will I receive updates on my project?',
-    faq_ans:
-      'Yes, we provide post-launch support to ensure smooth implementation and offer ongoing maintenance packages for clients needing regular updates or technical assistance.',
-  },
+ 
 ]
 
 

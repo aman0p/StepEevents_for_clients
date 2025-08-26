@@ -98,9 +98,7 @@ const Footer = () => {
             </div>
             <div className='flex flex-col gap-4'>
               <p className='font-medium'>{footerData?.contactDetails?.name}</p>
-              <p className='text-dark_black/60 dark:text-white/60'>
-                {footerData?.contactDetails?.address}
-              </p>
+             
               <p className='text-dark_black/60 hover:text-black dark:text-white/60 dark:hover:text-white'>
                 <Link href={`mailto:${footerData?.contactDetails?.email}`}>
                   {footerData?.contactDetails?.email}
@@ -109,6 +107,16 @@ const Footer = () => {
               <p className='text-dark_black/60 hover:text-black dark:text-white/60 dark:hover:text-white'>
                 <Link href={`tel:${footerData?.contactDetails?.phone}`}>
                   {footerData?.contactDetails?.phone}
+                </Link>
+              </p>
+              <p className='text-dark_black/60 hover:text-black dark:text-white/60 dark:hover:text-white'>
+                <Link href={`tel:${footerData?.contactDetails?.phone2}`}>
+                  {footerData?.contactDetails?.phone2}
+                </Link>
+              </p>
+              <p className='text-dark_black/60 hover:text-black dark:text-white/60 dark:hover:text-white'>
+                <Link href={`tel:${footerData?.contactDetails?.phone3}`}>
+                  {footerData?.contactDetails?.phone3}
                 </Link>
               </p>
             </div>

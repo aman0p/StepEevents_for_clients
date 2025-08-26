@@ -40,16 +40,15 @@ function HeroSection() {
               {...bottomAnimation}
               className='relative flex flex-col text-center items-center gap-4'>
               <h1 className='font-medium w-full'>
-                Building bold brands with
+              India’s Most Reliable
                 <span className='instrument-font italic font-normal dark:text-white/70'>
                   {' '}
-                  thoughtful design
+                  Team & Crew Partner
                 </span>
               </h1>
               <p className='max-w-38 text-dark_black/60 dark:text-white/60'>
-                At Step Events, we help small startups tackle the world’s biggest
-                challenges with tailored solutions, guiding you from strategy to
-                success in a competitive market.
+                STEP, India’s most reliable team/crew for Events, Leveraging a network of 1000+ smart student volunteers across multiple cities
+.
               </p>
             </motion.div>
 

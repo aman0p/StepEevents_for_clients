@@ -29,14 +29,14 @@ function OnlinePresence() {
           <div className='flex flex-col justify-center items-center gap-10 md:gap-20'>
             <div className='max-w-2xl text-center'>
               <h2>
-                How we transformed a small business’s
+                STEP's Work 
                 <span className='instrument-font italic font-normal dark:text-white/70'>
                   {' '}
-                  online presence
+                  & Gallery
                 </span>
               </h2>
             </div>
-            <div className='grid md:grid-cols-2 gap-x-6 gap-y-8'>
+            <div className='grid md:grid-cols-3 gap-x-6 gap-y-8'>
               {onlinePresenceList?.map((items:any, index:any) => {
                 return (
                   <div
@@ -53,19 +53,7 @@ function OnlinePresence() {
                       />
 
                       {/* Overlay div */}
-                      <Link
-                        href={'https://www.framer.com/@wrap-pixel/'}
-                        target='blank'
-                        className='absolute top-0 left-0 bg-black/50 w-full h-full rounded-2xl hidden group-hover:flex'>
-                        <span className='flex justify-end p-5 w-full'>
-                          <Icon
-                            icon='icon-park-solid:circle-right-up'
-                            width='50'
-                            height='50'
-                            style={{ color: '#fbfbfb' }}
-                          />
-                        </span>
-                      </Link>
+                      
                     </div>
 
                     <div className='flex flex-col items-start gap-4'>
